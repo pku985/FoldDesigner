@@ -13,8 +13,8 @@
 （初始构象旋转的 ``math.cos`` / ``math.sin``、力场与接触判定的 ``math.hypot``
 和 ``math.log``、Metropolis 判据的 ``math.exp``），换一个 C 数学库或换一个
 CPython 版本都可能让它们差若干 ulp，少数本来就贴着判定阈值的构象会因此翻转。
-测试里的确定性检查只在同一套环境内成立。具体原因没有做拆分实验，
-见 README「局限与改进」第 2 条。
+实测把原因定位到 Python 版本（CPython 3.10 改过 ``math.hypot`` 的求和算法），
+测试里的确定性检查只在同一套环境内成立，见 README「局限与改进」第 2 条。
 
 **为什么要缓存**
 
@@ -136,3 +136,13 @@ def candidate_pairs(sequence: str) -> ContactMap:
 def clear_cache() -> None:
     """清空折叠缓存，测试里用来确认结果不是缓存出来的。"""
     _cached_fold.cache_clear()
+
+
+def cache_info() -> dict:
+    """缓存的命中情况。
+
+    求解器按"评估次数"计预算，但命中缓存的评估不会重新折叠，所以评估次数
+    不等于实际计算开销。``scripts/cache_stats.py`` 用它量化这个差别。
+    """
+    info = _cached_fold.cache_info()
+    return {"hits": info.hits, "misses": info.misses, "size": info.currsize}

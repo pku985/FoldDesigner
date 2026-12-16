@@ -2,7 +2,7 @@
 
 import unittest
 
-from folddesigner.contact import contact_map_from_pairs
+from folddesigner.contact import contact_map_from_pairs, jaccard
 from folddesigner.scoring import INVALID_PENALTY, Score, best_score, score
 
 
@@ -48,12 +48,18 @@ class ScoreTest(unittest.TestCase):
     def test_both_empty_is_perfect(self):
         result = score(frozenset(), frozenset())
         self.assertTrue(result.perfect)
-        self.assertEqual(result.jaccard, 1.0)
 
-    def test_jaccard_value(self):
+    def test_jaccard_matches_score_components(self):
+        """Jaccard 只有 contact.jaccard 一个实现，这里确认得分的三个数能还原它。
+
+        并集大小 = |target| + |current − target| = total + extra，
+        所以命中除以 (total + extra) 就是 Jaccard；报告里用得分的三个数即可。
+        """
         target = cm((1, 5), (2, 6))
         current = cm((1, 5), (3, 7))
-        self.assertAlmostEqual(score(current, target).jaccard, 1 / 3)
+        result = score(current, target)
+        self.assertAlmostEqual(jaccard(current, target),
+                               result.hits / (result.total + result.extra))
 
     def test_describe_mentions_numbers(self):
         text = score(cm((1, 5)), cm((1, 5), (2, 6))).describe()

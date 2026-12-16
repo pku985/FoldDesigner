@@ -16,7 +16,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .contact import ContactMap, jaccard
+from .contact import ContactMap
 
 # 折叠失败的序列（初始弛豫后仍有键交叉或残基重叠）记成这个得分，
 # 必须比任何合法折叠都差，否则求解器会偏好"算不出来"的序列。
@@ -42,10 +42,6 @@ class Score:
     def perfect(self) -> bool:
         """完全一致即通关。"""
         return self.valid and self.missing == 0 and self.extra == 0
-
-    @property
-    def jaccard(self) -> float:
-        return (self.hits / (self.total + self.extra)) if (self.total + self.extra) else 1.0
 
     def describe(self) -> str:
         if not self.valid:
@@ -83,8 +79,3 @@ def best_score(contacts, target: ContactMap) -> Score:
     if best is None:
         raise ValueError("候选接触图不能为空。")
     return best
-
-
-def similarity(a: ContactMap, b: ContactMap) -> float:
-    """两个接触图的 Jaccard 相似度，报告里做分布对照时用。"""
-    return jaccard(a, b)

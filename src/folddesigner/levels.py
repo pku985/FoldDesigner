@@ -20,7 +20,7 @@ import random
 from dataclasses import dataclass
 from typing import Dict, List, Sequence, Tuple
 
-from .contact import ContactMap, contact_map_from_pairs, format_pairs
+from .contact import ContactMap, contact_map_from_pairs
 from .folding import DEFAULT_SEED, candidate_pairs, fold
 from .physics.physics13 import LETTERS, normalize_sequence
 
@@ -207,8 +207,3 @@ def dump_levels(levels: Sequence[Level], path: str, note: str = "") -> None:
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(payload, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
-
-
-def render_target(level: Level) -> str:
-    """把目标接触图写成一行文字。"""
-    return format_pairs(level.target)

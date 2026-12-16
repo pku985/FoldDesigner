@@ -6,6 +6,7 @@ import unittest
 from folddesigner.contact import contact_map_from_pairs
 from folddesigner.folding import (
     DEFAULT_SEED,
+    cache_info,
     candidate_pairs,
     clear_cache,
     fold,
@@ -67,6 +68,16 @@ class DeterminismTest(unittest.TestCase):
         fresh = fold("HHHPPPHHHPHP", DEFAULT_SEED)
         cached = fold("HHHPPPHHHPHP", DEFAULT_SEED)
         self.assertEqual(fresh, cached)
+
+    def test_cache_info_counts_hits_and_misses(self):
+        clear_cache()
+        self.assertEqual(cache_info(), {"hits": 0, "misses": 0, "size": 0})
+        fold("HHHPPPHHHPHP", DEFAULT_SEED)
+        self.assertEqual(cache_info()["misses"], 1)
+        fold("HHHPPPHHHPHP", DEFAULT_SEED)
+        self.assertEqual(cache_info()["hits"], 1)
+        clear_cache()
+        self.assertEqual(cache_info(), {"hits": 0, "misses": 0, "size": 0})
 
     def test_ensemble_uses_incrementing_seeds(self):
         results = fold_ensemble("HPKRQIJABCDEF", DEFAULT_SEED, restarts=3)
