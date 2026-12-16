@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 
+from folddesigner.console import force_utf8_output  # noqa: E402
 from folddesigner.folding import DEFAULT_SEED  # noqa: E402
 from folddesigner.levels import dump_levels, make_repair_level  # noqa: E402
 
@@ -32,6 +33,7 @@ OUTPUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 
 
 def main() -> int:
+    force_utf8_output()
     levels = []
     rng_seed = 1000
     for difficulty, spec in PLAN.items():

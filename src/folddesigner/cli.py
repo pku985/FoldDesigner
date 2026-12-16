@@ -22,6 +22,7 @@ import sys
 from typing import List, Optional
 
 from .contact import format_pairs
+from .console import force_utf8_output
 from .folding import DEFAULT_SEED, fold
 from .levels import Level, apply_move, load_levels, make_repair_level
 from .render import (
@@ -259,6 +260,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
+    # 输出含中文，重定向到非 UTF-8 的流时会崩，先统一成 UTF-8。
+    force_utf8_output()
     parser = build_parser()
     args = parser.parse_args(argv)
     if args.command == "play":

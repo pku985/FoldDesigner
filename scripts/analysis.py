@@ -37,6 +37,7 @@ from collections import Counter
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 
+from folddesigner.console import force_utf8_output  # noqa: E402
 from folddesigner.folding import DEFAULT_SEED, fold  # noqa: E402
 from folddesigner.levels import apply_move, load_levels  # noqa: E402
 from folddesigner.scoring import score  # noqa: E402
@@ -204,6 +205,7 @@ def pick_levels(levels, count: int):
 
 
 def main() -> int:
+    force_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("mode", choices=["degeneracy", "sensitivity", "all"])

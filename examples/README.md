@@ -20,21 +20,21 @@
 在项目根目录：
 
 ```bash
-PYTHONPATH=src PYTHONIOENCODING=utf-8 python -m folddesigner.cli list > examples/list_levels.txt
+PYTHONPATH=src python -m folddesigner.cli list > examples/list_levels.txt
 
-PYTHONPATH=src PYTHONIOENCODING=utf-8 python -m folddesigner.cli play --level intro-8-1 \
+PYTHONPATH=src python -m folddesigner.cli play --level intro-8-1 \
   < examples/play_intro-8-1.input.txt > examples/play_intro-8-1.output.txt
 
-PYTHONPATH=src PYTHONIOENCODING=utf-8 python -m folddesigner.cli play --level intro-8-1 --blank \
+PYTHONPATH=src python -m folddesigner.cli play --level intro-8-1 --blank \
   < examples/play_intro-8-1-blank.input.txt > examples/play_intro-8-1-blank.output.txt
 
-PYTHONPATH=src PYTHONIOENCODING=utf-8 python -m folddesigner.cli solve \
+PYTHONPATH=src python -m folddesigner.cli solve \
   --level standard-10-1 --solver anneal --budget 200 > examples/solve_standard-10-1_anneal.txt
 ```
 
 ## 两点说明
 
-- 这些输出是真实运行的捕获结果，用 `PYTHONIOENCODING=utf-8` 存成 UTF-8。不加这个变量时，Windows 上重定向到文件会按本地代码页（GBK）写，文件在别的系统上打开会是乱码。直接在终端里玩不受影响。
+- 这些输出是真实运行的捕获结果。程序启动时会把自己的输出统一成 UTF-8，所以直接重定向写出来的就是 UTF-8，不需要额外设环境变量（早期版本要设 `PYTHONIOENCODING=utf-8`，否则 Windows 上会按本地代码页写，文件在别的系统上打开会是乱码）。直接在终端里玩不受影响。
 - `play` 的输出里只有 `> ` 提示符，看不到敲进去的命令，因为输入是从文件管道进来的（终端里敲命令时命令本身会回显）。敲了什么看对应的 `.input.txt`。
 
 ## 为什么选这两关

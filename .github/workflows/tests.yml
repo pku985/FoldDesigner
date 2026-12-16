@@ -17,10 +17,9 @@ jobs:
         # Linux 固定用 24.04：ubuntu-latest 已指向 Ubuntu 26.04，setup-python 不再为它提供 3.9。
         os: [ubuntu-24.04, windows-latest, macos-latest]
         python-version: ["3.9", "3.12"]
-    env:
-      # 命令行输出含中文；英文版 Windows runner 的 stdout 默认是 cp1252，
-      # 直接打印会抛 UnicodeEncodeError。与捕获 examples/ 时用的编码保持一致。
-      PYTHONIOENCODING: utf-8
+    # 这里故意不设 PYTHONIOENCODING：命令行自己会把输出统一成 UTF-8
+    # （folddesigner/console.py），英文版 Windows runner 的 stdout 是 cp1252，
+    # 不设这个变量才能验证修复真的生效。
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

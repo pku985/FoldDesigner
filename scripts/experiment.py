@@ -29,6 +29,7 @@ import zlib
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 
+from folddesigner.console import force_utf8_output  # noqa: E402
 from folddesigner.levels import load_levels  # noqa: E402
 from folddesigner.solvers import SOLVER_NAMES, SOLVERS  # noqa: E402
 
@@ -38,6 +39,7 @@ OUTPUT = os.path.join(ROOT, "docs", "experiment_results.json")
 
 
 def main() -> int:
+    force_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--budget", type=int, default=150, help="每次求解最多评估多少次")

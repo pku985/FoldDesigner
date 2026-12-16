@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 
 from analysis import pick_levels  # noqa: E402
+from folddesigner.console import force_utf8_output  # noqa: E402
 from folddesigner.levels import load_levels  # noqa: E402
 from folddesigner.solvers import hill_climbing, simulated_annealing  # noqa: E402
 
@@ -39,6 +40,7 @@ SCHEDULES = [(2.0, 0.1), (1.0, 0.1), (0.5, 0.1), (0.3, 0.05)]
 
 
 def main() -> int:
+    force_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--budget", type=int, default=100)

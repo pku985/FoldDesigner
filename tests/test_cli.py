@@ -75,6 +75,21 @@ class ListTest(unittest.TestCase):
             cli.main(["show", "--level", "no-such-level"])
 
 
+class OutputEncodingTest(unittest.TestCase):
+    """输出被重定向到非 UTF-8 的流时不能崩。"""
+
+    def test_list_survives_non_utf8_redirect(self):
+        # 英文版 Windows 上把输出重定向到文件时用的是 cp1252，中文会抛
+        # UnicodeEncodeError；现在统一成 UTF-8，既不崩，写出来的也是 UTF-8。
+        raw = io.BytesIO()
+        stream = io.TextIOWrapper(raw, encoding="cp1252")
+        with redirect_stdout(stream):
+            code = cli.main(["list"])
+        stream.flush()
+        self.assertEqual(code, 0)
+        self.assertIn("共 30 关", raw.getvalue().decode("utf-8"))
+
+
 class BlankSequenceTest(unittest.TestCase):
     def test_prefers_polar_p(self):
         level = make_repair_level("t", 6, "standard", rng_seed=11)
