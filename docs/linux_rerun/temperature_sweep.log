@@ -1,0 +1,16 @@
+扫描 12 关：challenge-10-1、intro-6-1、standard-8-1、challenge-10-2、intro-6-2、standard-8-2、challenge-10-3、intro-6-3、standard-8-3、challenge-12-1、intro-6-4、standard-8-4
+  贪心爬山（对照）               通关 14/24  用时 458s
+  模拟退火 2.0→0.1           通关 13/24  用时 1280s
+  模拟退火 1.0→0.1           通关 15/24  用时 1818s
+  模拟退火 0.5→0.1           通关 15/24  用时 2185s
+  模拟退火 0.3→0.05          通关 13/24  用时 2313s
+
+预算 100 次评估，每关 2 个种子，共 12 关
+策略                             通关率         通关时平均评估
+anneal_0.5_0.1               62.5%            36.4
+anneal_1.0_0.1               62.5%            36.9
+hill                         58.3%            13.0
+anneal_0.3_0.05              54.2%            30.5
+anneal_2.0_0.1               54.2%            28.8
+
+写入 /home/rocky/FoldDesigner/docs/temperature_sweep.json

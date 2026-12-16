@@ -1,0 +1,4 @@
+关卡 standard-10-1（standard）长度 10  目标接触 3 对  可用字母 ABCDEFHIJKPQR  步数上限 6
+模拟退火: 通关  评估 107 次  最终 命中 3/3  缺失 0  多余 0  得分 3
+找到的序列: CAJAJPPPFH
+原始序列  : BIBPIEICJB

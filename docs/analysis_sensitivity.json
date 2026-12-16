@@ -1,0 +1,891 @@
+{
+  "fold_seed": 20261114,
+  "levels": 12,
+  "positions_scanned": 98,
+  "mean_unchanged_ratio": 0.29336734693877553,
+  "critical_positions": 23,
+  "critical_ratio": 0.23469387755102042,
+  "elapsed_seconds": 137.0,
+  "rows": [
+    {
+      "level": "challenge-10-1",
+      "length": 10,
+      "alphabet_size": 13,
+      "target_size": 2,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 12,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 1,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 11,
+          "mean_delta": -0.08333333333333333,
+          "min_delta": -1
+        },
+        {
+          "position": 2,
+          "wild_type": "J",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -2,
+          "min_delta": -3
+        },
+        {
+          "position": 3,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 6,
+          "mean_delta": -0.5833333333333334,
+          "min_delta": -2
+        },
+        {
+          "position": 4,
+          "wild_type": "K",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -1.6666666666666667,
+          "min_delta": -3
+        },
+        {
+          "position": 5,
+          "wild_type": "E",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -1.9166666666666667,
+          "min_delta": -4
+        },
+        {
+          "position": 6,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -1.25,
+          "min_delta": -2
+        },
+        {
+          "position": 7,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -2.5833333333333335,
+          "min_delta": -6
+        },
+        {
+          "position": 8,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 6,
+          "mean_delta": -2.0833333333333335,
+          "min_delta": -5
+        },
+        {
+          "position": 9,
+          "wild_type": "F",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -2.6666666666666665,
+          "min_delta": -3
+        }
+      ]
+    },
+    {
+      "level": "intro-6-1",
+      "length": 6,
+      "alphabet_size": 4,
+      "target_size": 3,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 2,
+          "mean_delta": -1,
+          "min_delta": -3
+        },
+        {
+          "position": 1,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -3
+        },
+        {
+          "position": 2,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3,
+          "min_delta": -3
+        },
+        {
+          "position": 3,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2.6666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 4,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 1,
+          "mean_delta": -2,
+          "min_delta": -3
+        },
+        {
+          "position": 5,
+          "wild_type": "P",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2,
+          "min_delta": -2
+        }
+      ]
+    },
+    {
+      "level": "standard-8-1",
+      "length": 8,
+      "alphabet_size": 13,
+      "target_size": 5,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "K",
+          "mutations": 12,
+          "same_map": 7,
+          "mean_delta": -0.5833333333333334,
+          "min_delta": -2
+        },
+        {
+          "position": 1,
+          "wild_type": "K",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -4
+        },
+        {
+          "position": 2,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -2.1666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 3,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -2.1666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 4,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -3.6666666666666665,
+          "min_delta": -7
+        },
+        {
+          "position": 5,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -4.333333333333333,
+          "min_delta": -6
+        },
+        {
+          "position": 6,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1.1666666666666667,
+          "min_delta": -5
+        },
+        {
+          "position": 7,
+          "wild_type": "E",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -1.5,
+          "min_delta": -2
+        }
+      ]
+    },
+    {
+      "level": "challenge-10-2",
+      "length": 10,
+      "alphabet_size": 13,
+      "target_size": 3,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "Q",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -1.4166666666666667,
+          "min_delta": -2
+        },
+        {
+          "position": 1,
+          "wild_type": "I",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -1.8333333333333333,
+          "min_delta": -4
+        },
+        {
+          "position": 2,
+          "wild_type": "C",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -3,
+          "min_delta": -4
+        },
+        {
+          "position": 3,
+          "wild_type": "C",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -3.75,
+          "min_delta": -4
+        },
+        {
+          "position": 4,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -2.4166666666666665,
+          "min_delta": -5
+        },
+        {
+          "position": 5,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -0.9166666666666666,
+          "min_delta": -3
+        },
+        {
+          "position": 6,
+          "wild_type": "F",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -2.25,
+          "min_delta": -4
+        },
+        {
+          "position": 7,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -0.9166666666666666,
+          "min_delta": -2
+        },
+        {
+          "position": 8,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -0.5833333333333334,
+          "min_delta": -1
+        },
+        {
+          "position": 9,
+          "wild_type": "Q",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -0.8333333333333334,
+          "min_delta": -1
+        }
+      ]
+    },
+    {
+      "level": "intro-6-2",
+      "length": 6,
+      "alphabet_size": 4,
+      "target_size": 4,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 2,
+          "mean_delta": -1.3333333333333333,
+          "min_delta": -4
+        },
+        {
+          "position": 1,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3.3333333333333335,
+          "min_delta": -4
+        },
+        {
+          "position": 2,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 1,
+          "mean_delta": -2.6666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 3,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3.6666666666666665,
+          "min_delta": -5
+        },
+        {
+          "position": 4,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -4.666666666666667,
+          "min_delta": -5
+        },
+        {
+          "position": 5,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 2,
+          "mean_delta": -0.3333333333333333,
+          "min_delta": -1
+        }
+      ]
+    },
+    {
+      "level": "standard-8-2",
+      "length": 8,
+      "alphabet_size": 13,
+      "target_size": 4,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "J",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -1.4166666666666667,
+          "min_delta": -2
+        },
+        {
+          "position": 1,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -5
+        },
+        {
+          "position": 2,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1.1666666666666667,
+          "min_delta": -2
+        },
+        {
+          "position": 3,
+          "wild_type": "E",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -2.75,
+          "min_delta": -4
+        },
+        {
+          "position": 4,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -2.1666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 5,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -3.6666666666666665,
+          "min_delta": -6
+        },
+        {
+          "position": 6,
+          "wild_type": "H",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1.25,
+          "min_delta": -4
+        },
+        {
+          "position": 7,
+          "wild_type": "P",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -4.25,
+          "min_delta": -6
+        }
+      ]
+    },
+    {
+      "level": "challenge-10-3",
+      "length": 10,
+      "alphabet_size": 13,
+      "target_size": 2,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 12,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 1,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -1.4166666666666667,
+          "min_delta": -2
+        },
+        {
+          "position": 2,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -2.75,
+          "min_delta": -4
+        },
+        {
+          "position": 3,
+          "wild_type": "J",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -4.75,
+          "min_delta": -8
+        },
+        {
+          "position": 4,
+          "wild_type": "I",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -5
+        },
+        {
+          "position": 5,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -2.1666666666666665,
+          "min_delta": -4
+        },
+        {
+          "position": 6,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1.5833333333333333,
+          "min_delta": -4
+        },
+        {
+          "position": 7,
+          "wild_type": "K",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -1.6666666666666667,
+          "min_delta": -4
+        },
+        {
+          "position": 8,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -0.8333333333333334,
+          "min_delta": -2
+        },
+        {
+          "position": 9,
+          "wild_type": "Q",
+          "mutations": 12,
+          "same_map": 11,
+          "mean_delta": -0.08333333333333333,
+          "min_delta": -1
+        }
+      ]
+    },
+    {
+      "level": "intro-6-3",
+      "length": 6,
+      "alphabet_size": 4,
+      "target_size": 3,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 3,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 1,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2,
+          "min_delta": -2
+        },
+        {
+          "position": 2,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3.3333333333333335,
+          "min_delta": -5
+        },
+        {
+          "position": 3,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -3
+        },
+        {
+          "position": 4,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2.3333333333333335,
+          "min_delta": -3
+        },
+        {
+          "position": 5,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 2,
+          "mean_delta": -0.6666666666666666,
+          "min_delta": -2
+        }
+      ]
+    },
+    {
+      "level": "standard-8-3",
+      "length": 8,
+      "alphabet_size": 13,
+      "target_size": 2,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 7,
+          "mean_delta": -1.0833333333333333,
+          "min_delta": -3
+        },
+        {
+          "position": 1,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -1.4166666666666667,
+          "min_delta": -3
+        },
+        {
+          "position": 2,
+          "wild_type": "E",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -1.0833333333333333,
+          "min_delta": -2
+        },
+        {
+          "position": 3,
+          "wild_type": "I",
+          "mutations": 12,
+          "same_map": 6,
+          "mean_delta": -1.4166666666666667,
+          "min_delta": -5
+        },
+        {
+          "position": 4,
+          "wild_type": "J",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -0.75,
+          "min_delta": -2
+        },
+        {
+          "position": 5,
+          "wild_type": "Q",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -0.6666666666666666,
+          "min_delta": -1
+        },
+        {
+          "position": 6,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 12,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 7,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 12,
+          "mean_delta": 0,
+          "min_delta": 0
+        }
+      ]
+    },
+    {
+      "level": "challenge-12-1",
+      "length": 12,
+      "alphabet_size": 13,
+      "target_size": 8,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 12,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 1,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1.5833333333333333,
+          "min_delta": -5
+        },
+        {
+          "position": 2,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -4.083333333333333,
+          "min_delta": -6
+        },
+        {
+          "position": 3,
+          "wild_type": "P",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -5.666666666666667,
+          "min_delta": -9
+        },
+        {
+          "position": 4,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -4.833333333333333,
+          "min_delta": -8
+        },
+        {
+          "position": 5,
+          "wild_type": "R",
+          "mutations": 12,
+          "same_map": 2,
+          "mean_delta": -3.8333333333333335,
+          "min_delta": -7
+        },
+        {
+          "position": 6,
+          "wild_type": "P",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -3.1666666666666665,
+          "min_delta": -9
+        },
+        {
+          "position": 7,
+          "wild_type": "P",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -2.1666666666666665,
+          "min_delta": -6
+        },
+        {
+          "position": 8,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -3.5,
+          "min_delta": -8
+        },
+        {
+          "position": 9,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 5,
+          "mean_delta": -3.3333333333333335,
+          "min_delta": -6
+        },
+        {
+          "position": 10,
+          "wild_type": "K",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -5.5,
+          "min_delta": -10
+        },
+        {
+          "position": 11,
+          "wild_type": "B",
+          "mutations": 12,
+          "same_map": 7,
+          "mean_delta": -1.6666666666666667,
+          "min_delta": -4
+        }
+      ]
+    },
+    {
+      "level": "intro-6-4",
+      "length": 6,
+      "alphabet_size": 4,
+      "target_size": 3,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "K",
+          "mutations": 3,
+          "same_map": 3,
+          "mean_delta": 0,
+          "min_delta": 0
+        },
+        {
+          "position": 1,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -1.3333333333333333,
+          "min_delta": -2
+        },
+        {
+          "position": 2,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -2,
+          "min_delta": -4
+        },
+        {
+          "position": 3,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3,
+          "min_delta": -3
+        },
+        {
+          "position": 4,
+          "wild_type": "H",
+          "mutations": 3,
+          "same_map": 0,
+          "mean_delta": -3.6666666666666665,
+          "min_delta": -5
+        },
+        {
+          "position": 5,
+          "wild_type": "R",
+          "mutations": 3,
+          "same_map": 2,
+          "mean_delta": -1.6666666666666667,
+          "min_delta": -5
+        }
+      ]
+    },
+    {
+      "level": "standard-8-4",
+      "length": 8,
+      "alphabet_size": 13,
+      "target_size": 4,
+      "per_position": [
+        {
+          "position": 0,
+          "wild_type": "E",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -0.6666666666666666,
+          "min_delta": -1
+        },
+        {
+          "position": 1,
+          "wild_type": "Q",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -1.5,
+          "min_delta": -3
+        },
+        {
+          "position": 2,
+          "wild_type": "A",
+          "mutations": 12,
+          "same_map": 4,
+          "mean_delta": -1,
+          "min_delta": -2
+        },
+        {
+          "position": 3,
+          "wild_type": "P",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -1.5,
+          "min_delta": -3
+        },
+        {
+          "position": 4,
+          "wild_type": "I",
+          "mutations": 12,
+          "same_map": 1,
+          "mean_delta": -3.5833333333333335,
+          "min_delta": -8
+        },
+        {
+          "position": 5,
+          "wild_type": "C",
+          "mutations": 12,
+          "same_map": 0,
+          "mean_delta": -2.0833333333333335,
+          "min_delta": -3
+        },
+        {
+          "position": 6,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 3,
+          "mean_delta": -1.5,
+          "min_delta": -3
+        },
+        {
+          "position": 7,
+          "wild_type": "D",
+          "mutations": 12,
+          "same_map": 7,
+          "mean_delta": -0.8333333333333334,
+          "min_delta": -2
+        }
+      ]
+    }
+  ]
+}

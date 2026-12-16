@@ -1,0 +1,34 @@
+  已折叠 500/4096  用时 25s
+  已折叠 1000/4096  用时 53s
+  已折叠 1500/4096  用时 80s
+  已折叠 2000/4096  用时 110s
+  已折叠 2500/4096  用时 139s
+  已折叠 3000/4096  用时 167s
+  已折叠 3500/4096  用时 195s
+  已折叠 4000/4096  用时 221s
+
+枚举 4096 条序列，用时 226.8s
+  折叠失败 0 条
+  有接触的序列 2455 条（59.9%）
+  不同接触图 47 种
+  简并度：最大 1641，中位 18.0，最小 1
+写入 D:\FoldDesigner\docs\analysis_degeneracy_len6.json
+
+敏感度实验扫描 12 关：challenge-10-1、intro-6-1、standard-8-1、challenge-10-2、intro-6-2、standard-8-2、challenge-10-3、intro-6-3、standard-8-3、challenge-12-1、intro-6-4、standard-8-4
+  完成 challenge-10-1  用时 14s
+  完成 intro-6-1  用时 14s
+  完成 standard-8-1  用时 26s
+  完成 challenge-10-2  用时 42s
+  完成 intro-6-2  用时 42s
+  完成 standard-8-2  用时 54s
+  完成 challenge-10-3  用时 69s
+  完成 intro-6-3  用时 69s
+  完成 standard-8-3  用时 85s
+  完成 challenge-12-1  用时 122s
+  完成 intro-6-4  用时 122s
+  完成 standard-8-4  用时 137s
+
+扫描 98 个位置，用时 137.0s
+  突变后接触图完全不变的平均比例 29.3%
+  关键位置（任何突变都会改变接触图）23 个，占 23.5%
+写入 D:\FoldDesigner\docs\analysis_sensitivity.json

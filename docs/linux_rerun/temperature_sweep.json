@@ -1,0 +1,880 @@
+{
+  "budget": 100,
+  "seeds": 2,
+  "levels": 12,
+  "elapsed_seconds": 2312.8,
+  "summary": {
+    "anneal_0.3_0.05": {
+      "runs": 24,
+      "solved": 13,
+      "success_rate": 0.5416666666666666,
+      "mean_evaluations_when_solved": 30.53846153846154
+    },
+    "anneal_0.5_0.1": {
+      "runs": 24,
+      "solved": 15,
+      "success_rate": 0.625,
+      "mean_evaluations_when_solved": 36.4
+    },
+    "anneal_1.0_0.1": {
+      "runs": 24,
+      "solved": 15,
+      "success_rate": 0.625,
+      "mean_evaluations_when_solved": 36.86666666666667
+    },
+    "anneal_2.0_0.1": {
+      "runs": 24,
+      "solved": 13,
+      "success_rate": 0.5416666666666666,
+      "mean_evaluations_when_solved": 28.76923076923077
+    },
+    "hill": {
+      "runs": 24,
+      "solved": 14,
+      "success_rate": 0.5833333333333334,
+      "mean_evaluations_when_solved": 13
+    }
+  },
+  "records": [
+    {
+      "solver": "hill",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 43
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 7
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 10
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 11
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 32
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 10
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 13
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 24
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 19
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 4
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 38
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 35
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 20
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 79
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 13
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 61
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 79
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 3
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 36
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 4
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_2.0_0.1",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 38
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 71
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 20
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 35
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 18
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 14
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 63
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 3
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 95
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 86
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 4
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_1.0_0.1",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 41
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 20
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 47
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 30
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 14
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 61
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 53
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 3
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 95
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 86
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 4
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 86
+    },
+    {
+      "solver": "anneal_0.5_0.1",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 48
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 20
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 47
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 30
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 14
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 44
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 3
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 95
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 86
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 2
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 4
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100
+    },
+    {
+      "solver": "anneal_0.3_0.05",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100
+    }
+  ]
+}

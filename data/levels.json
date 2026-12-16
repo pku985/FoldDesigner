@@ -1,0 +1,1082 @@
+{
+  "note": "由 scripts/make_levels.py 在本机生成；目标接触图来自本机评估器，原始序列一定能通关。折叠种子固定，重复生成结果一致。",
+  "count": 30,
+  "levels": [
+    {
+      "level_id": "intro-6-1",
+      "difficulty": "intro",
+      "length": 6,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "solution": "HRHKKP",
+      "start": "PKHKKP",
+      "broken": [
+        0,
+        1
+      ],
+      "reveal": true,
+      "max_steps": 5
+    },
+    {
+      "level_id": "intro-6-2",
+      "difficulty": "intro",
+      "length": 6,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "solution": "RKHRKH",
+      "start": "RKHKKH",
+      "broken": [
+        3
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-6-3",
+      "difficulty": "intro",
+      "length": 6,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "solution": "RHKHRR",
+      "start": "RHPHRR",
+      "broken": [
+        2
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-6-4",
+      "difficulty": "intro",
+      "length": 6,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "solution": "KHHRHR",
+      "start": "KHRRHR",
+      "broken": [
+        2
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-8-1",
+      "difficulty": "intro",
+      "length": 8,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "RRRKKPRH",
+      "start": "RRRKKHHH",
+      "broken": [
+        5,
+        6
+      ],
+      "reveal": true,
+      "max_steps": 5
+    },
+    {
+      "level_id": "intro-8-2",
+      "difficulty": "intro",
+      "length": 8,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "PHRHKHKH",
+      "start": "KHRHKHKK",
+      "broken": [
+        0,
+        7
+      ],
+      "reveal": true,
+      "max_steps": 5
+    },
+    {
+      "level_id": "intro-8-3",
+      "difficulty": "intro",
+      "length": 8,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "solution": "HPKPPHPH",
+      "start": "HPKPRPPH",
+      "broken": [
+        4,
+        5
+      ],
+      "reveal": true,
+      "max_steps": 5
+    },
+    {
+      "level_id": "intro-8-4",
+      "difficulty": "intro",
+      "length": 8,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "RKHHHPHK",
+      "start": "RKHHHKHK",
+      "broken": [
+        5
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-10-1",
+      "difficulty": "intro",
+      "length": 10,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "PRPRHPRRKK",
+      "start": "PRPPHPPRKK",
+      "broken": [
+        3,
+        6
+      ],
+      "reveal": true,
+      "max_steps": 5
+    },
+    {
+      "level_id": "intro-10-2",
+      "difficulty": "intro",
+      "length": 10,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "solution": "KKPRRKHHKP",
+      "start": "KKPRRKHHHP",
+      "broken": [
+        8
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-10-3",
+      "difficulty": "intro",
+      "length": 10,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "solution": "KKHRPRRRKP",
+      "start": "KKHRPRRKKP",
+      "broken": [
+        7
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "intro-10-4",
+      "difficulty": "intro",
+      "length": 10,
+      "alphabet": "HPKR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "solution": "KPPRPHKKRP",
+      "start": "KPPRPHKPRP",
+      "broken": [
+        7
+      ],
+      "reveal": true,
+      "max_steps": 4
+    },
+    {
+      "level_id": "standard-8-1",
+      "difficulty": "standard",
+      "length": 8,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "solution": "KKAHAHDE",
+      "start": "PKAHAJDE",
+      "broken": [
+        0,
+        5
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "standard-8-2",
+      "difficulty": "standard",
+      "length": 8,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "solution": "JADEAHHP",
+      "start": "JADEJHHE",
+      "broken": [
+        4,
+        7
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "standard-8-3",
+      "difficulty": "standard",
+      "length": 8,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "solution": "BREIJQRR",
+      "start": "BREQEQRI",
+      "broken": [
+        3,
+        4,
+        7
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-8-4",
+      "difficulty": "standard",
+      "length": 8,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "solution": "EQAPICDD",
+      "start": "EQKPIDFD",
+      "broken": [
+        2,
+        5,
+        6
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-10-1",
+      "difficulty": "standard",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "BIBPIEICJB",
+      "start": "BIBEIEIDJB",
+      "broken": [
+        3,
+        7
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "standard-10-2",
+      "difficulty": "standard",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "solution": "CCKHAKHCKK",
+      "start": "CAKFAPHCKK",
+      "broken": [
+        1,
+        3,
+        5
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-10-3",
+      "difficulty": "standard",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "solution": "AFDBRDIKJP",
+      "start": "AFDBHDEKJP",
+      "broken": [
+        4,
+        6
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "standard-10-4",
+      "difficulty": "standard",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "solution": "BAIRHKCERC",
+      "start": "BAIREHAERC",
+      "broken": [
+        4,
+        5,
+        6
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-12-1",
+      "difficulty": "standard",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "solution": "JJCKDEJHKHPH",
+      "start": "JECKDEJCKHPI",
+      "broken": [
+        1,
+        7,
+        11
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-12-2",
+      "difficulty": "standard",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "solution": "CHPPIACKCAFF",
+      "start": "CHPPIACICAFH",
+      "broken": [
+        7,
+        11
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "standard-12-3",
+      "difficulty": "standard",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "solution": "IQIICHEAPHFR",
+      "start": "IQIICEBAPHKR",
+      "broken": [
+        5,
+        6,
+        10
+      ],
+      "reveal": true,
+      "max_steps": 7
+    },
+    {
+      "level_id": "standard-12-4",
+      "difficulty": "standard",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "solution": "BHCHIIQJFKKB",
+      "start": "BBCHIIQJFKBB",
+      "broken": [
+        1,
+        10
+      ],
+      "reveal": true,
+      "max_steps": 6
+    },
+    {
+      "level_id": "challenge-10-1",
+      "difficulty": "challenge",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "solution": "BBJAKERAAF",
+      "start": "BBJAKDPQAH",
+      "broken": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "reveal": false,
+      "max_steps": 9
+    },
+    {
+      "level_id": "challenge-10-2",
+      "difficulty": "challenge",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "solution": "QICCDHFDHQ",
+      "start": "QCCJCBQDHQ",
+      "broken": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "reveal": false,
+      "max_steps": 10
+    },
+    {
+      "level_id": "challenge-10-3",
+      "difficulty": "challenge",
+      "length": 10,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "solution": "ABBJIDAKRQ",
+      "start": "PBBJQFAKFR",
+      "broken": [
+        0,
+        4,
+        5,
+        8,
+        9
+      ],
+      "reveal": false,
+      "max_steps": 10
+    },
+    {
+      "level_id": "challenge-12-1",
+      "difficulty": "challenge",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "solution": "AABPRRPPBDKB",
+      "start": "DHBPRKPPBDHB",
+      "broken": [
+        0,
+        1,
+        5,
+        10
+      ],
+      "reveal": false,
+      "max_steps": 9
+    },
+    {
+      "level_id": "challenge-12-2",
+      "difficulty": "challenge",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "solution": "FJIQBIDAQEAQ",
+      "start": "QJPQBKDAQEHQ",
+      "broken": [
+        0,
+        2,
+        5,
+        10
+      ],
+      "reveal": false,
+      "max_steps": 9
+    },
+    {
+      "level_id": "challenge-12-3",
+      "difficulty": "challenge",
+      "length": 12,
+      "alphabet": "ABCDEFHIJKPQR",
+      "seed": 20261114,
+      "target": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "solution": "AHRKCPDIJHRB",
+      "start": "DHAECPDIJHFI",
+      "broken": [
+        0,
+        2,
+        3,
+        10,
+        11
+      ],
+      "reveal": false,
+      "max_steps": 10
+    }
+  ]
+}

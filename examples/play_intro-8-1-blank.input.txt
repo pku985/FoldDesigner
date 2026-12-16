@@ -1,0 +1,7 @@
+set 0 R
+set 1 R
+set 2 R
+set 3 K
+set 4 K
+set 6 R
+set 7 H

@@ -1,0 +1,159 @@
+{
+  "length": 6,
+  "alphabet": "HPKR",
+  "fold_seed": 20261114,
+  "sequences_enumerated": 4096,
+  "fold_failed": 0,
+  "sequences_with_contacts": 2455,
+  "distinct_contact_maps": 47,
+  "degeneracy_max": 1641,
+  "degeneracy_min": 1,
+  "degeneracy_mean": 87.14893617021276,
+  "degeneracy_median": 18,
+  "energy_mean": -0.8019011042619825,
+  "energy_min": -2.627869631165897,
+  "top_maps": [
+    {
+      "contacts": [],
+      "sequences": 1641
+    },
+    {
+      "contacts": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "sequences": 524
+    },
+    {
+      "contacts": [
+        [
+          2,
+          4
+        ]
+      ],
+      "sequences": 259
+    },
+    {
+      "contacts": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "sequences": 194
+    },
+    {
+      "contacts": [
+        [
+          3,
+          5
+        ]
+      ],
+      "sequences": 189
+    },
+    {
+      "contacts": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "sequences": 157
+    },
+    {
+      "contacts": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "sequences": 153
+    },
+    {
+      "contacts": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sequences": 107
+    },
+    {
+      "contacts": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "sequences": 72
+    },
+    {
+      "contacts": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "sequences": 69
+    }
+  ],
+  "elapsed_seconds": 226.8
+}
