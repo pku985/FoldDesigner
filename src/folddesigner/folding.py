@@ -9,9 +9,12 @@
 两处都用同一个整数种子，所以同一条序列、同一个种子，在同一台机器上
 永远得到同一个结果。游戏的"可复现"指的就是这一点。
 
-注意跨机器不保证：初始构象的旋转用到 ``math.cos`` / ``math.sin``，
-不同操作系统的数学库最后一位可能不同，坐标会有极小差别，
-经过弛豫放大后可能得到不同的折叠结果。测试里的确定性检查也只在同一台机器上成立。
+注意换一套环境就不保证了：这条链路上多处用到不是精确舍入的数学函数
+（初始构象旋转的 ``math.cos`` / ``math.sin``、力场与接触判定的 ``math.hypot``
+和 ``math.log``、Metropolis 判据的 ``math.exp``），换一个 C 数学库或换一个
+CPython 版本都可能让它们差若干 ulp，少数本来就贴着判定阈值的构象会因此翻转。
+测试里的确定性检查只在同一套环境内成立。具体原因没有做拆分实验，
+见 README「局限与改进」第 2 条。
 
 **为什么要缓存**
 
@@ -57,10 +60,17 @@ class FoldResult:
     error: Optional[str] = None
 
 
-def _run_fold(sequence: str, seed: int) -> FoldResult:
+def _run_fold(sequence: str, seed: int,
+              config: Optional[ContinuousAnnealingConfig] = None) -> FoldResult:
+    """折叠一次。``config`` 为 None 时用本项目统一的按长度缩放配置。
+
+    ``fold`` 和 ``fold_with_config`` 都走这里，避免两份几乎相同的代码
+    各自演化（改了一处忘了另一处，行为就会不一致）。
+    """
     sequence = normalize_sequence(sequence)
     length = len(sequence)
-    config = baseline_config(length)
+    if config is None:
+        config = baseline_config(length)
     rng = random.Random(seed)
     positions = random_saw_initial(length, rng)
     try:
@@ -110,26 +120,7 @@ def fold_ensemble(sequence: str, seed: int = DEFAULT_SEED, restarts: int = 8) ->
 
 def fold_with_config(sequence: str, seed: int, config: ContinuousAnnealingConfig) -> FoldResult:
     """用自定义退火配置折叠，不走缓存。主要给实验和测试用。"""
-    sequence = normalize_sequence(sequence)
-    rng = random.Random(seed)
-    positions = random_saw_initial(len(sequence), rng)
-    try:
-        result = run_continuous_annealing(sequence, seed, config, positions, progress=False)
-    except ValueError as exc:
-        return FoldResult(sequence=sequence, seed=seed, ok=False, error=str(exc))
-    best = result["best"]
-    return FoldResult(
-        sequence=sequence,
-        seed=seed,
-        ok=True,
-        energy=float(best["metrics"]["physical_total"]),
-        contacts=contact_map_from_pairs(best["contact_pairs"]),
-        contact_kinds=tuple((int(i), int(j), str(k)) for i, j, k in best["contact_pairs"]),
-        positions=tuple((float(x), float(y)) for x, y in best["positions"]),
-        accepted_moves=int(result["accepted_moves"]),
-        uphill_accepted_moves=int(result["uphill_accepted_moves"]),
-        duration_seconds=float(result["duration_seconds"]),
-    )
+    return _run_fold(sequence, seed, config)
 
 
 def candidate_pairs(sequence: str) -> ContactMap:

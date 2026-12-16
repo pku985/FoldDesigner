@@ -31,6 +31,37 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(args.budget, 200)
 
 
+class ArgumentValidationTest(unittest.TestCase):
+    """参数校验：非法参数应该给一句话提示，而不是一屏堆栈。"""
+
+    def test_play_rejects_level_together_with_random(self):
+        # 以前 --random 会静默忽略 --level，让人以为玩的是指定那一关
+        with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            cli.main(["play", "--level", "intro-6-1", "--random"])
+
+    def test_play_rejects_too_short_random_length(self):
+        # 长度 3 最多只有 (0,2) 一对可能接触，达不到目标下限，
+        # 以前会在 200 次尝试后抛 RuntimeError 堆栈
+        for length in (-3, 0, 1, 2, 3):
+            with self.subTest(length=length):
+                with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as caught:
+                    cli.main(["play", "--random", "--length", str(length)])
+                self.assertIn("--length", str(caught.exception))
+
+    def test_play_rejects_too_long_random_length(self):
+        with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as caught:
+            cli.main(["play", "--random", "--length", "200"])
+        self.assertIn("--length", str(caught.exception))
+
+    def test_solve_rejects_nonpositive_budget(self):
+        # 预算 0 以前照样评估一次，和"预算就是评估次数"的说法矛盾
+        for budget in ("0", "-5"):
+            with self.subTest(budget=budget):
+                with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as caught:
+                    cli.main(["solve", "--level", "intro-6-1", "--budget", budget])
+                self.assertIn("--budget", str(caught.exception))
+
+
 class ListTest(unittest.TestCase):
     def test_list_runs(self):
         buffer = io.StringIO()

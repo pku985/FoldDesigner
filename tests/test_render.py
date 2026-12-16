@@ -51,6 +51,23 @@ class ConformationTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             render_conformation("HPK", [(0.0, 0.0), (1.0, 0.0)])
 
+    def test_two_residues_in_one_cell_show_both(self):
+        """两个残基挤同一格时并排显示两个字母，并且不提示。
+
+        模块文档一度写成"只显示序号大的那个"，和代码不符；
+        这个测试把实际行为钉住。
+        """
+        text = render_conformation("ABCD", [(0, 0), (1, 0), (1.1, 0.1), (2, 0)])
+        self.assertIn("BC", text)
+        self.assertNotIn("注意", text)
+
+    def test_three_residues_in_one_cell_warn(self):
+        """挤进三个以上才只显示前两个，并在图下给出提示。"""
+        text = render_conformation("ABCDE", [(0, 0), (1, 0), (1.1, 0.1), (0.9, -0.1), (2, 0)])
+        self.assertIn("BC", text)
+        self.assertIn("注意", text)
+        self.assertIn("只显示前两个", text)
+
 
 class SequenceTest(unittest.TestCase):
     def test_broken_positions_marked(self):

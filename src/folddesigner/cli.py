@@ -37,6 +37,13 @@ DATA = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
     "data", "levels.json")
 
+# --random 的链长范围。
+# 下限 4：长度 3 最多只有 (0,2) 一对可能接触，而关卡要求目标至少
+# max(2, 链长/4) = 2 对，所以 3 以下永远生成不出有解的关卡。
+# 上限 20：再长则一次折叠接近一秒，而交互模式每改一个字母都要折叠一次。
+MIN_RANDOM_LENGTH = 4
+MAX_RANDOM_LENGTH = 20
+
 
 def _load() -> List[Level]:
     if not os.path.isfile(DATA):
@@ -105,8 +112,21 @@ def _blank_sequence(level: Level) -> str:
 
 def cmd_play(args: argparse.Namespace) -> int:
     if args.random:
-        level = make_repair_level("random", args.length, args.difficulty,
-                                  rng_seed=random.randrange(1 << 30), fold_seed=DEFAULT_SEED)
+        if args.length < MIN_RANDOM_LENGTH:
+            raise SystemExit(
+                f"--length 至少为 {MIN_RANDOM_LENGTH}。更短的链形不成足够的接触，"
+                f"生成不出有解的关卡。")
+        if args.length > MAX_RANDOM_LENGTH:
+            raise SystemExit(
+                f"--length 最多为 {MAX_RANDOM_LENGTH}。更长的链折叠一次要几秒，"
+                f"交互体验会很差。")
+        try:
+            level = make_repair_level("random", args.length, args.difficulty,
+                                      rng_seed=random.randrange(1 << 30), fold_seed=DEFAULT_SEED)
+        except (RuntimeError, ValueError) as exc:
+            # 随机生成本来就可能失败（折叠不出足够接触、突变没破坏结构等），
+            # 这不是程序出错，不该给用户一屏堆栈。
+            raise SystemExit(f"没能生成随机关卡：{exc}\n再试一次，或换一个 --length / --difficulty。")
     else:
         level = _find(_load(), args.level)
 
@@ -195,6 +215,9 @@ def cmd_play(args: argparse.Namespace) -> int:
 
 
 def cmd_solve(args: argparse.Namespace) -> int:
+    if args.budget < 1:
+        # 求解器至少要评估一次起始序列，预算 0 或负数没有意义。
+        raise SystemExit("--budget 至少为 1。")
     level = _find(_load(), args.level)
     rng = random.Random(args.seed)
     result = solve(level, args.solver, rng, args.budget)
@@ -238,8 +261,12 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: Optional[List[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
-    if args.command == "play" and not args.random and not args.level:
-        parser.error("play 需要 --level 或 --random")
+    if args.command == "play":
+        if not args.random and not args.level:
+            parser.error("play 需要 --level 或 --random")
+        if args.random and args.level:
+            # 以前这里会静默忽略 --level，让人以为玩的是指定的那一关。
+            parser.error("--level 和 --random 不能同时给：前者玩指定关卡，后者现场随机生成")
     return args.func(args)
 
 

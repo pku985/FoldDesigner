@@ -69,6 +69,11 @@ def run_degeneracy(length: int, alphabet: str, seed: int) -> dict:
             print(f"  已折叠 {index + 1}/{total}  用时 {time.time() - started:.0f}s", flush=True)
 
     sizes = list(map_counts.values())
+    # "无接触"也是 map_counts 里的一项，但它不是一个结构。报告简并度时
+    # 必须把它单独拿出来，否则 "一共出现了多少种结构" 会多算一种，
+    # 而且 "最常见的结构" 会变成 "根本没折出结构"。
+    empty_sequences = map_counts.get(frozenset(), 0)
+    nonempty_sizes = [count for mapping, count in map_counts.items() if mapping]
     payload = {
         "length": length,
         "alphabet": alphabet,
@@ -76,7 +81,11 @@ def run_degeneracy(length: int, alphabet: str, seed: int) -> dict:
         "sequences_enumerated": total,
         "fold_failed": failed,
         "sequences_with_contacts": with_contacts,
+        "sequences_without_contacts": empty_sequences,
         "distinct_contact_maps": len(map_counts),
+        "distinct_nonempty_contact_maps": len(nonempty_sizes),
+        "degeneracy_max_nonempty": max(nonempty_sizes) if nonempty_sizes else 0,
+        "degeneracy_median_nonempty": statistics.median(nonempty_sizes) if nonempty_sizes else 0.0,
         "degeneracy_max": max(sizes) if sizes else 0,
         "degeneracy_min": min(sizes) if sizes else 0,
         "degeneracy_mean": statistics.mean(sizes) if sizes else 0.0,
@@ -92,9 +101,13 @@ def run_degeneracy(length: int, alphabet: str, seed: int) -> dict:
     print(f"\n枚举 {total} 条序列，用时 {payload['elapsed_seconds']}s")
     print(f"  折叠失败 {failed} 条")
     print(f"  有接触的序列 {with_contacts} 条（{with_contacts / total * 100:.1f}%）")
-    print(f"  不同接触图 {len(map_counts)} 种")
-    print(f"  简并度：最大 {payload['degeneracy_max']}，"
+    print(f"  没有接触的序列 {empty_sequences} 条（{empty_sequences / total * 100:.1f}%）")
+    print(f"  不同接触图 {len(map_counts)} 种，其中非空的 {len(nonempty_sizes)} 种"
+          f"（\"无接触\"本身不是一种结构）")
+    print(f"  简并度（含无接触）：最大 {payload['degeneracy_max']}，"
           f"中位 {payload['degeneracy_median']:.1f}，最小 {payload['degeneracy_min']}")
+    print(f"  简并度（只看非空）：最大 {payload['degeneracy_max_nonempty']}，"
+          f"中位 {payload['degeneracy_median_nonempty']:.1f}")
     return payload
 
 
