@@ -14,8 +14,13 @@ jobs:
       matrix:
         # 覆盖 README 声明支持的下限 3.9 与开发所用的 3.12；
         # 三个操作系统都跑，是因为本项目的折叠结果依赖浮点实现（见 README 局限第 2 条）。
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # Linux 固定用 24.04：ubuntu-latest 已指向 Ubuntu 26.04，setup-python 不再为它提供 3.9。
+        os: [ubuntu-24.04, windows-latest, macos-latest]
         python-version: ["3.9", "3.12"]
+    env:
+      # 命令行输出含中文；英文版 Windows runner 的 stdout 默认是 cp1252，
+      # 直接打印会抛 UnicodeEncodeError。与捕获 examples/ 时用的编码保持一致。
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

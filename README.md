@@ -99,6 +99,8 @@
 
 `examples/` 里的关卡列表、修复模式通关和求解器演示这三条命令，在两个平台上输出内容一致（Windows 写文件时用的是 CRLF 换行）。换平台后请先运行 `python scripts/make_levels.py` 重新生成关卡。
 
+命令行输出含中文。在非 UTF-8 的控制台（例如英文版 Windows）上把输出重定向到文件或管道时，先设 `PYTHONIOENCODING=utf-8`，否则会抛 `UnicodeEncodeError`；`examples/` 里的输出就是这样捕获的。
+
 **运行测试**（在项目根目录）：
 
 ```bash
