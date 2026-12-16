@@ -107,6 +107,30 @@ class ContactExtractionTest(unittest.TestCase):
                 self.assertGreaterEqual(j - i, 2)
 
 
+class FoldWithConfigTest(unittest.TestCase):
+    """``fold_with_config`` 和 ``fold`` 必须走同一套折叠逻辑。
+
+    这两个函数以前是两份几乎相同的代码，改了一处忘了另一处就会不一致。
+    """
+
+    def test_baseline_config_matches_plain_fold(self):
+        from folddesigner.folding import fold_with_config
+        from folddesigner.initial import baseline_config
+
+        for sequence in SEQUENCES:
+            expected = fold(sequence, DEFAULT_SEED)
+            got = fold_with_config(sequence, DEFAULT_SEED, baseline_config(len(sequence)))
+            self.assertEqual(got, expected, f"{sequence} 两条路径结果不一致")
+
+    def test_custom_config_is_honoured(self):
+        from folddesigner.folding import fold_with_config
+        from folddesigner.physics.continuous_anneal import ContinuousAnnealingConfig
+
+        result = fold_with_config("HPKRQIJABCDEF", DEFAULT_SEED,
+                                  ContinuousAnnealingConfig(steps=1))
+        self.assertTrue(result.ok)
+
+
 class InputValidationTest(unittest.TestCase):
     def test_rejects_single_residue(self):
         with self.assertRaises(ValueError):

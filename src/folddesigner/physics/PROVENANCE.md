@@ -26,6 +26,13 @@ from .physics13 import Fold, Relaxer, radius_of_gyration
 | `physics13.py` | `9babd1860188cad2d76df173c0e46bb44819ac1116e7a942c41c931ad831f2ec` |
 | `continuous_anneal.py`（改动前） | 见 `PROVENANCE.sha256` |
 
+## 同一来源的第三处复用
+
+`src/folddesigner/initial.py` 里的 `random_saw_initial` 和 `config_for_length`
+也来自第五版，出自 `build_multiresidue_dataset.py`，逻辑未改，只是从那个大文件里
+单独抽出来并补了说明。它不在本目录下，所以没有列进上面的哈希表；
+说明见该文件的模块文档。
+
 ## 这两个模块在本项目里承担什么
 
 - `physics13.py`：13 种残基的连续力场。负责给定序列和坐标，算出能量、接触对、键交叉与碰撞检查。
