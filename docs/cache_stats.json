@@ -1,0 +1,38 @@
+{
+  "budget": 100,
+  "seeds": 2,
+  "levels": 12,
+  "note": "每个求解器开始前清空缓存，所以三个求解器互不共享缓存。",
+  "summary": {
+    "anneal": {
+      "name": "模拟退火",
+      "runs": 24,
+      "solved": 9,
+      "evaluations": 1763,
+      "folds": 1628,
+      "cache_hits": 135,
+      "hit_rate": 0.07657402155416904,
+      "elapsed_seconds": 810.7
+    },
+    "hill": {
+      "name": "贪心爬山",
+      "runs": 24,
+      "solved": 16,
+      "evaluations": 1046,
+      "folds": 752,
+      "cache_hits": 294,
+      "hit_rate": 0.28107074569789675,
+      "elapsed_seconds": 490.6
+    },
+    "random": {
+      "name": "随机搜索",
+      "runs": 24,
+      "solved": 5,
+      "evaluations": 2216,
+      "folds": 2162,
+      "cache_hits": 54,
+      "hit_rate": 0.024368231046931407,
+      "elapsed_seconds": 761.7
+    }
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "budget": 100,
+  "seeds": 3,
+  "levels": 12,
+  "elapsed_seconds": 1584.2,
+  "summary": {
+    "hill": {
+      "name": "爬山 accept_equal=False（现默认）",
+      "runs": 36,
+      "solved": 24,
+      "success_rate": 0.6666666666666666,
+      "mean_evaluations_when_solved": 14.541666666666666,
+      "median_evaluations_when_solved": 11.0
+    },
+    "hill_equal": {
+      "name": "爬山 accept_equal=True",
+      "runs": 36,
+      "solved": 24,
+      "success_rate": 0.6666666666666666,
+      "mean_evaluations_when_solved": 26.083333333333332,
+      "median_evaluations_when_solved": 17.0
+    }
+  },
+  "records": [
+    {
+      "solver": "hill",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 43,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 0
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-1",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 0
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 6,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 32,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-1",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 6,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 10,
+      "final_score": 5
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-1",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 1
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-2",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 0
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 17,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 7,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-2",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 8,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 11,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 32,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-2",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 3,
+      "final_score": 4
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 10,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 1
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-10-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 27,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 11,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 13,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 17,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 24,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 2,
+      "final_score": 2
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 7
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 19,
+      "final_score": 8
+    },
+    {
+      "solver": "hill",
+      "level": "challenge-12-1",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 24,
+      "final_score": 8
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 4,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 5,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "intro-6-4",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 16,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    },
+    {
+      "solver": "hill",
+      "level": "standard-8-4",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 48,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-1",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 1
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-1",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 59,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-1",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 6,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 37,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-1",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 6,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 10,
+      "final_score": 5
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-1",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-2",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-2",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 1
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-2",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 17,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 45,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-2",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-2",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 12,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-2",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 9,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-2",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 3,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 12,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 24,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-10-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 44,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 44,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-3",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 64,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-3",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 39,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-3",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 2,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-3",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 2,
+      "final_score": 2
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-12-1",
+      "seed": 0,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 7
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-12-1",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 19,
+      "final_score": 8
+    },
+    {
+      "solver": "hill_equal",
+      "level": "challenge-12-1",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 7
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 4,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-4",
+      "seed": 1,
+      "solved": true,
+      "evaluations": 15,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "intro-6-4",
+      "seed": 2,
+      "solved": true,
+      "evaluations": 88,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-4",
+      "seed": 0,
+      "solved": true,
+      "evaluations": 17,
+      "final_score": 4
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-4",
+      "seed": 1,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    },
+    {
+      "solver": "hill_equal",
+      "level": "standard-8-4",
+      "seed": 2,
+      "solved": false,
+      "evaluations": 100,
+      "final_score": 3
+    }
+  ]
+}

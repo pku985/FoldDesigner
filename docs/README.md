@@ -7,6 +7,10 @@
 | `experiment_log.txt` | 对比实验的运行日志 |
 | `temperature_sweep.json` | 模拟退火的温度扫描 |
 | `temperature_sweep_log.txt` | 温度扫描的运行日志 |
+| `accept_equal.json` | 贪心爬山 `accept_equal` 的对照：只改这一个参数 |
+| `accept_equal_log.txt` | `accept_equal` 对照的运行日志 |
+| `cache_stats.json` | 评估次数与实际折叠次数的对照：每个求解器的缓存命中率 |
+| `cache_stats_log.txt` | 缓存统计的运行日志 |
 | `analysis_degeneracy_len6.json` | 简并度分析：长度 6、字母表 HPKR 的全部 4096 条序列 |
 | `analysis_sensitivity.json` | 单点突变敏感度：12 关 98 个位置的逐位置扫描 |
 | `analysis_log.txt` | 两个分析实验的运行日志 |
@@ -20,4 +24,6 @@
 python scripts/experiment.py --budget 100 --seeds 3
 python scripts/analysis.py all --levels 12
 python scripts/temperature_sweep.py --seeds 2 --levels 12
+python scripts/accept_equal.py --seeds 3 --levels 12
+python scripts/cache_stats.py --seeds 2 --levels 12
 ```

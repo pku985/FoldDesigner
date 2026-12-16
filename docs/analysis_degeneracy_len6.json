@@ -5,7 +5,11 @@
   "sequences_enumerated": 4096,
   "fold_failed": 0,
   "sequences_with_contacts": 2455,
+  "sequences_without_contacts": 1641,
   "distinct_contact_maps": 47,
+  "distinct_nonempty_contact_maps": 46,
+  "degeneracy_max_nonempty": 524,
+  "degeneracy_median_nonempty": 17.0,
   "degeneracy_max": 1641,
   "degeneracy_min": 1,
   "degeneracy_mean": 87.14893617021276,
@@ -155,5 +159,5 @@
       "sequences": 69
     }
   ],
-  "elapsed_seconds": 226.8
+  "elapsed_seconds": 287.6
 }

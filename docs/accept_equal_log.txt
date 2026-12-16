@@ -1,0 +1,10 @@
+对照 12 关：challenge-10-1、intro-6-1、standard-8-1、challenge-10-2、intro-6-2、standard-8-2、challenge-10-3、intro-6-3、standard-8-3、challenge-12-1、intro-6-4、standard-8-4
+  爬山 accept_equal=False（现默认）         通关 24/36  累计用时 646s
+  爬山 accept_equal=True               通关 24/36  累计用时 1584s
+
+预算 100 次评估，每关 3 个种子，共 12 关
+策略                                         通关率         通关时平均评估         通关时中位评估
+爬山 accept_equal=False（现默认）               66.7%            14.5            11.0
+爬山 accept_equal=True                     66.7%            26.1            17.0
+
+写入 D:\FoldDesigner\docs\accept_equal.json
